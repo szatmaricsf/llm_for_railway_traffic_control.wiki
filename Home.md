@@ -11,4 +11,4 @@ You can find the results of the discussions in the attached file.
 
 [Forgalmi utasítás válaszok.xlsx](https://github.com/user-attachments/files/22683350/Forgalmi.utasitas.valaszok.xlsx)
 
-We are really thankful for our friend and expert, Balázs Piller who give lot of profession to the revision of the LLM anwers.
+We are really thankful for our friend and expert, Balázs Piller who give lot of profession to the inspection of the LLM answers.
